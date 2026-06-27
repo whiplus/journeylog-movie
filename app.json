@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "JourneyLog Movie",
+    "slug": "journeylog-movie",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "journeylog",
+    "backgroundColor": "#0A0A0A",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "旅の写真・動画を選んでVlogを作成するために使用します。",
+        "NSPhotoLibraryAddUsageDescription": "書き出した動画をカメラロールに保存するために使用します。",
+        "NSLocationWhenInUseUsageDescription": "撮影地の経路をプロットし、地名検索のために使用します。"
+      }
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-video",
+      "expo-font",
+      "expo-asset",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "旅の写真・動画を選んでVlogを作成するために使用します。"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "撮影日時・位置情報を読み取り、経路を自動生成するために使用します。",
+          "savePhotosPermission": "書き出した動画をカメラロールに保存するために使用します。"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "撮影地の経路をプロットし、地名検索のために使用します。"
+        }
+      ],
+      "expo-sharing",
+      "expo-splash-screen"
+    ]
+  }
+}
